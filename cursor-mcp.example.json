@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linuse": {
+      "command": "/home/YOU/linuse/.venv/bin/python",
+      "args": ["/home/YOU/linuse/mcp_server.py"]
+    }
+  }
+}

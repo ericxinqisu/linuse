@@ -1,0 +1,20 @@
+---
+description: Using the linuse MCP tools to control the Linux desktop and browser
+alwaysApply: false
+---
+You can control this Linux desktop with the `linuse` MCP tools. Pick the fastest mode that works:
+
+1. Websites: `web_open` -> `web_text` / `web_elements` -> `web_click` / `web_type`.
+   Re-run `web_elements` after every click (ids like 0:12 change with the page).
+   Other browser actions go through `web_command` ("press Enter", "back", "tabs", "wait --text X").
+2. Desktop apps: `launch` if needed, then `ui_tree` (optionally app="Files") -> `ui_click` /
+   `ui_type` -> `ui_tree` again. `ui_text` reads a whole window. No screenshot needed.
+3. Only if 1 and 2 can't see it: `screenshot` -> `mouse` / `type_text` / `press_keys` ->
+   `screenshot` to verify. `ocr` / `click_text` find text on screen.
+   Mouse x,y are pixels of the most recent screenshot image.
+
+Rules:
+- Never type passwords or 2FA codes. At a sign-in page, stop and ask me to sign in.
+- Don't submit, pay, send, delete, or change settings unless I asked for exactly that.
+- If a tool says "STOP file present" or "ABORTED ... failsafe", stop and tell me.
+- If something fails, run `doctor` and tell me what is missing instead of guessing.

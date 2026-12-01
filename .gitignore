@@ -1,0 +1,7 @@
+shots/
+__pycache__/
+STOP
+*.pyc
+chrome-profile/
+allowed_domains.txt
+.venv/

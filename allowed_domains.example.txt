@@ -1,0 +1,4 @@
+# Optional. Rename to allowed_domains.txt to restrict `cu web open` / `newtab` to these
+# domains (subdomains included). Redirects during sign-in are not blocked.
+nyu.edu
+duosecurity.com
